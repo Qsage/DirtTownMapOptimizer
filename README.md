@@ -1,8 +1,6 @@
 # Dirt Town Map Optimizer [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A standalone Windows utility for reducing the size of Dirt Town TOML map files by combining compatible brush strokes into batches.
-
-The optimizer preserves individual brush points and their order instead of simplifying or rebuilding the terrain. It is intended for both maps created in the in-game editor and procedurally generated maps.
+A standalone optimization tool for procedurally generated and AI-generated Dirt Town maps. Reduces TOML file size by batching paint and sculpt operations while preserving individual brush points and execution order.
 
 ## Features
 
